@@ -1,0 +1,9 @@
+[mode]
+normal_main = { fg = "black", bg = "blue", bold = true }
+normal_alt  = { fg = "black",  bg = "green" }
+
+select_main = { fg = "black", bg = "green", bold = true }
+select_alt  = { fg = "black", bg = "darkgray" }
+
+unset_main  = { fg = "black", bg = "red", bold = true }
+unset_alt   = { fg = "black",   bg = "darkgray" }
