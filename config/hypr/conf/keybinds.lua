@@ -6,6 +6,9 @@ local programs = require("conf.programs")
 
 local mainMod = "SUPER" -- Sets "Windows" key as main modifier
 
+-- Fullscreen
+hl.bind(mainMod .. " + G", hl.dsp.window.fullscreen({ mode = "fullscreen", action = "toggle" }))
+
 -- Example binds, see https://wiki.hypr.land/Configuring/Basics/Binds/ for more
 hl.bind(mainMod .. " + Q", hl.dsp.exec_cmd(programs.terminal))
 local closeWindowBind = hl.bind(mainMod .. " + C", hl.dsp.window.close())
